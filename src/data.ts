@@ -16,6 +16,21 @@ export const MOCK_PRODUCTS: Product[] = [
   category: 'Plants'
 },
 {
+    id: '14',
+    name: 'Gardening Gloves',
+    price: 9.99,
+    image: 'https://images.unsplash.com/photo-1622383563227-04401ab4e5ea?q=80&w=1200&auto=format&fit=crop',
+    category: 'Outil'
+  },
+  {
+  id: '4',
+  name: 'Orchid',
+  price: 35.0,
+  image:
+  'https://i.pinimg.com/736x/bb/c4/48/bbc4488610511504d56abaa336fbd519.jpg',
+  category: 'Flower'
+},
+{
   id: '2',
   name: 'Gardening Trowel',
   price: 12.5,
@@ -24,21 +39,117 @@ export const MOCK_PRODUCTS: Product[] = [
   category: 'Outil'
 },
 {
-  id: '3',
-  name: 'Sunflower Seeds',
-  price: 4.99,
-  image:
-  'https://i.pinimg.com/736x/2a/95/93/2a9593ec5a091ca39439af297ecd0610.jpg',
-  category: 'Seeds'
+    id: '7',
+    name: 'Pothos (Golden)',
+    price: 15.0,
+    image: 'https://images.unsplash.com/photo-1596547609652-9cf5d8d76921?q=80&w=1200&auto=format&fit=crop',
+    category: 'Plants'
 },
 {
-  id: '4',
-  name: 'Orchid',
-  price: 35.0,
+    id: '21',
+    name: 'African Violet',
+    price: 14.50,
+    image: 'https://i.pinimg.com/736x/af/d3/43/afd34351e1db6929d85c2f8b338fd829.jpg',
+    category: 'Flower'
+  },
+
+
+{
+  id: '6',
+  name: 'Snake Plant',
+  price: 20.0,
   image:
-  'https://i.pinimg.com/736x/dc/cc/48/dccc48e325f12c37bd0b03134246abdd.jpg',
-  category: 'Flower'
+  'https://i.pinimg.com/1200x/24/d3/7a/24d37acbe66af6a2813fb788aeafe8c9.jpg',
+  category: 'Plants'
 },
+
+{
+    id: '15',
+    name: 'Moisture Meter',
+    price: 15.00,
+    image: 'https://i.pinimg.com/1200x/b7/0d/72/b70d72d5b3f9bc07ade8ef193fdfe9b7.jpg',
+    category: 'Outil'
+  },
+{
+    id: '8',
+    name: 'Fiddle Leaf Fig',
+    price: 45.0,
+    image: 'https://i.pinimg.com/1200x/2d/c5/f8/2dc5f86ece7e2ddc254a717702dd92bb.jpg',
+    category: 'Plants'
+  },
+  {
+    id: '34',
+    name: 'Chamomile Seeds',
+    price: 3.80,
+    image: 'https://images.unsplash.com/photo-1560717789-0ac7c58ac90a?q=80&w=1200&auto=format&fit=crop',
+    category: 'Seeds'
+  },
+{
+    id: '9',
+    name: 'Peace Lily',
+    price: 22.5,
+    image: 'https://i.pinimg.com/1200x/91/eb/2a/91eb2a2872988f81740c55b2031cd21e.jpg',
+    category: 'Plants'
+},
+{
+    id: '10',
+    name: 'Aloe Vera',
+    price: 18.0,
+    image: 'https://i.pinimg.com/736x/7c/de/5b/7cde5b6a3f8b7e51671052cd6d5d192e.jpg',
+    category: 'Plants'
+  },
+  {
+    id: '32',
+    name: 'Hot Chili Pepper Mix',
+    price: 4.99,
+    image: 'https://i.pinimg.com/1200x/1a/ed/5e/1aed5e6994ef4ec153febc4ab90cd272.jpg',
+    category: 'Seeds'
+  },
+{
+    id: '11',
+    name: 'Calathea Orbifolia',
+    price: 28.0,
+    image: 'https://i.pinimg.com/736x/f2/d0/74/f2d074ee9355c827774c93189d352906.jpg',
+    category: 'Plants'
+  },
+  {
+    id: '12',
+    name: 'Premium Trowel',
+    price: 12.50,
+    image: 'https://images.unsplash.com/photo-1617576683096-00fc8eecb3af?q=80&w=1200&auto=format&fit=crop',
+    category: 'Outil'
+  },
+  {
+    id: '24',
+    name: 'Lavender Grow Kit',
+    price: 12.99,
+    image: 'https://i.pinimg.com/1200x/25/ab/9d/25ab9d96078a743d369ed356ae9a45c2.jpg',
+    category: 'Seeds'
+  },
+{
+    id: '13',
+    name: 'Pruning Shears',
+    price: 24.99,
+    image: 'https://i.pinimg.com/736x/37/78/e7/3778e72993eeb251ec852d59a535f109.jpg',
+    category: 'Outil'
+  },
+  
+  
+  {
+    id: '16',
+    name: 'Mini Plant Mister',
+    price: 14.50,
+    image: 'https://i.pinimg.com/736x/43/6b/53/436b530fc1643bd3a02886dc07a4ca7d.jpg',
+    category: 'Outil'
+  },
+  {
+    id: '23',
+    name: 'Organic Basil Seeds',
+    price: 3.50,
+    image: 'https://i.pinimg.com/1200x/69/44/a0/6944a06c8e0447bb752b77f66980260b.jpg',
+    category: 'Seeds'
+  },
+  
 {
   id: '5',
   name: 'Watering Can',
@@ -47,14 +158,47 @@ export const MOCK_PRODUCTS: Product[] = [
   'https://i.pinimg.com/1200x/24/26/c6/2426c662483bd1669ffa0ba9212a844d.jpg',
   category: 'Outil'
 },
-{
-  id: '6',
-  name: 'Snake Plant',
-  price: 20.0,
+  {
+    id: '18',
+    name: 'Orchid (Phalaenopsis)',
+    price: 29.99,
+    image: 'https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?q=80&w=1200&auto=format&fit=crop',
+    category: 'Flower'
+  },
+  {
+    id: '19',
+    name: 'Anthurium (Flamingo Flower)',
+    price: 26.00,
+    image: 'https://images.unsplash.com/photo-1603436326446-74e2d65f3168?q=80&w=1200&auto=format&fit=crop',
+    category: 'Flower'
+  },
+  
+  
+  {
+    id: '22',
+    name: 'Begonia Maculata',
+    price: 25.00,
+    image: 'https://i.pinimg.com/1200x/5c/0d/7f/5c0d7fc63fd1e36e214bb098402edbd9.jpg',
+    category: 'Flower'
+  },
+  {
+  id: '3',
+  name: 'Sunflower Seeds',
+  price: 4.99,
   image:
-  'https://i.pinimg.com/1200x/24/d3/7a/24d37acbe66af6a2813fb788aeafe8c9.jpg',
-  category: 'Plants'
-}];
+  'https://i.pinimg.com/736x/2a/95/93/2a9593ec5a091ca39439af297ecd0610.jpg',
+  category: 'Seeds'
+},
+
+  {
+    id: '25',
+    name: 'Cherry Tomato Seeds',
+    price: 3.99,
+    image: 'https://i.pinimg.com/1200x/cb/a4/d3/cba4d31cce9e67139dc17589f1955670.jpg',
+    category: 'Seeds'
+  }
+
+];
 
 
 export const MOCK_USER_PLANTS: Plant[] = [
